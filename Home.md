@@ -30,8 +30,14 @@ It is used in case of Billing,Forms ,normal  remotewebapplication ,
   client-server.but  it  will  post  and  get  objects   from  server that  can  be
   
   exchanged through out  sessions.
+
+
   
-  eg)  When  you enter   details  using  CH$  program  that   creates   a   data  object
+  EXAMPLE
+  ========
+
+
+  When  you enter   details  using  CH$  program  that   creates   a   data  object
   
   called  as .dsn  file;  that can  be  exchanged  through  out   sessions.
   
