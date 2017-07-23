@@ -1886,7 +1886,10 @@ use  wdba.exe  and  rename  it   as wdba.CH$.exe
 
 and  now  excecute  in  browser   as  shown   below...
 
+=====================================================================
+
 A) What are the modules present in CHDollar?
+=================================================
 
 CHDollar is a wide topic focused only on
 
@@ -1894,21 +1897,23 @@ Proxy Remote Webapplication with TYPE-2 (CLient and Server)...
 
 There are 4 modules present in CHDollar...
 
-CHDOLLAR
+=> CHDOLLAR
 
-CHDOLLAR-JSTAR
+=> CHDOLLAR-JSTAR
 
-CHDOLLAR-JWP
+=> CHDOLLAR-JWP
 
-CHDOLLAR with JDollar(JWEB) Technology...
+=> CHDOLLAR with JDollar(JWEB) Technology...
 
 What are the advantages of CH$ P.L over JSTAR P.L?
+=====================================================
 
 CH$ is used in variety of remote webapplication like ATM banking, biometric,
 
 Reservation like bus,train,cinema ticket,etc.
 
 Why we focus CHDollar?
+======================
 
 Suppose a banking customer want to update his account
 
