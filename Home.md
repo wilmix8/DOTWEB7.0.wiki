@@ -29,7 +29,7 @@ It is used in case of Billing,Forms ,normal  remotewebapplication ,
   
   client-server.but  it  will  post  and  get  objects   from  server that  can  be
   
-  exchanged through out  sessions.
+  exchanged through out  sessions or  between  two  computers  say  client  and  server.
 
 
   
@@ -1919,7 +1919,7 @@ Why we focus CHDollar?
 
 Suppose a banking customer want to update his account
 
-in banking website.. That data or information is stolen hackers..
+in banking website.. That data or information is stolen hackers when  you  use  any  today  webservers..
 
 SO CHDollar is used for security side  for  banking  and  finance  domain
 
@@ -1928,6 +1928,20 @@ Since we already know the fact that if you use .exe or .dbs file in CHDollar the
 it will be more safe..
 
 So CHDollar is focused ....
+
+
+
+Important  note:
+================
+
+When  you  host   Jdollar  or  Chdollar  Servers   in  any  of  your   today
+
+available   hosting   provider.  You   can   see  Jdollar  or   Chdollar   website   at  any  mobile phones
+
+or  at  internet.  but  there  is   no need  to reveal  your  information   to  google...   
+
+
+SO   Hosting    is  mandaltory   for  CHDollar  p.L  and  Jdollar  p.l   to  publish   the  webpages.
 
 
 
