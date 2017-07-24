@@ -1905,6 +1905,8 @@ There are 4 modules present in CHDollar...
 
 => CHDOLLAR with JDollar(JWEB) Technology...
 
+=>  It  is  used  with  C#  and  Arrow# -  Manufacturing  and  statistics domain
+
 What are the advantages of CH$ P.L over JSTAR P.L?
 =====================================================
 
