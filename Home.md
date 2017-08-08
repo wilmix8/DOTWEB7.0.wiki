@@ -1887,32 +1887,38 @@ use  wdba.exe  and  rename  it   as wdba.CH$.exe
 and  now  excecute  in  browser   as  shown   below...
 
 =====================================================================
+A) What   are the  modules   present  in  CHDollar?
+===================================================
 
-A) What are the modules present in CHDollar?
-=================================================
+CHDollar  is  a  wide  topic focused  only   on  
 
-CHDollar is a wide topic focused only on
+Proxy Remote  Webapplication  with  TYPE-2  (CLient  and  Server)...
 
-Proxy Remote Webapplication with TYPE-2 (CLient and Server)...
 
-There are 4 modules present in CHDollar...
+There   are    4  modules   present  in  CHDollar...
 
-=> CHDOLLAR
+1)  CHDOLLAR-CH$ (used  for  normalremotewebapplication)
 
-=> CHDOLLAR-JSTAR
+2) CHDOLLAR-chdollar-J$-ATM BANKING
 
-=> CHDOLLAR-JWP
+2)  CHDOLLAR-JSTAR-ADVANCEDWEBDESIGN(biometric)
 
-=> CHDOLLAR with JDollar(JWEB) Technology...
+3)  CHDOLLAR-JWP (used  for  Reservation )
 
-=>  It  is  used  with  C#  and  Arrow# -  Manufacturing  and  statistics domain
+4)  CHDOLLAR  with  JDollar(JWEB)  Technology...(Here  JDollar(JWEB)  is  focused)
 
-What are the advantages of CH$ P.L over JSTAR P.L?
-=====================================================
+5)  It  is  used  with  C#  and  Arrow# -  Manufacturing  and  statistics domain
 
-CH$ is used in variety of remote webapplication like ATM banking, biometric,
 
-Reservation like bus,train,cinema ticket,etc.
+
+What  are  the  advantages  of  CH$ P.L  over  JSTAR P.L?
+==========================================================
+
+CH$  is  used  in  variety  of  remote  webapplication  like  ATM  banking,  biometric,Manufacturing  and  statistics domain,Reservation  like  bus,train,cinema  ticket,etc.
+
+
+
+
 
 Why we focus CHDollar?
 ======================
