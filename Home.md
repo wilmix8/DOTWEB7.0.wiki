@@ -1926,7 +1926,7 @@ There   are    7  modules   present  in  CHDollar...
 What  are  the  advantages  of  CH$ P.L  over  JSTAR P.L?
 ==========================================================
 
-CH$  is  used  in  variety  of  remote  webapplication  like  ATM  banking,  biometric,Manufacturing  and  statistics domain,Reservation  like  bus,train,cinema  ticket,etc.
+CH$  is  used  in  variety  of  remote  webapplication  like  ATM  banking,  biometric,Reservation  like  bus,train,cinema  ticket,etc.
 
 
 
