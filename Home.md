@@ -1895,19 +1895,31 @@ CHDollar  is  a  wide  topic focused  only   on
 Proxy Remote  Webapplication  with  TYPE-2  (CLient  and  Server)...
 
 
-There   are    4  modules   present  in  CHDollar...
+There   are    7  modules   present  in  CHDollar...
 
-1)  CHDOLLAR-CH$ (used  for  normalremotewebapplication)
+1)  CHDOLLAR-CH$ (used  for  normalremotewebapplication)(This module is included  in  CHDollar)
 
-2) CHDOLLAR-chdollar-J$-ATM BANKING
+2) CHDOLLAR-chdollar-J$-ATM BANKING(This module is included  in  CHDollar)
 
-2)  CHDOLLAR-JSTAR-ADVANCEDWEBDESIGN(biometric)
+3)  CHDOLLAR-JSTARPart1-ADVANCEDWEBDESIGN(biometric) and  CHDollar-JSTARPart2(Library  management and other client-server projects)
 
-3)  CHDOLLAR-JWP (used  for  Reservation )
+(This module is included  in  CHDollar)
 
-4)  CHDOLLAR  with  JDollar(JWEB)  Technology...(Here  JDollar(JWEB)  is  focused)
+4)  CHDOLLAR-JWP (used  for  Reservation based  projects )
 
-5)  It  is  used  with  C#  and  Arrow# -  Manufacturing  and  statistics domain
+(This module is included  in  CHDollar)
+
+5)  CHDOLLAR  with  JDollar(JWEB)  Technology...(Here  JDollar(JWEB)  is  focused)
+
+(This module is included  in  CHDollar)
+
+6)  It  is  used  with  C@  and  Arrow# -  Manufacturing  and  statistics domain
+
+(This module is not included in  CHDollar;  you  can  see  more  detail  at  C@  and  Arrow#)
+
+7)  CHDOLLAR  with  CDollar,Gdollar  (OnlineBills , forms,reports)(we can  use  C# Technology)
+
+(This module is included  in  CHDollar)
 
 
 
