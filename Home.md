@@ -10,7 +10,7 @@
 <p>&nbsp;</p>
 
 <p align=centre><strong><u><span style="font-size:16px">CHDOLLAR(CH$)ProgrammingLanguage</span></u></strong></p>
-<p><strong><u>                                          ================================</u></strong></p>
+
 <p>&nbsp;</p>
 
 <p><br />
@@ -1842,7 +1842,7 @@ angular.CH$<br />
 
 <p>&nbsp;</p>
 
-<p><strong><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12px">=================END &nbsp;OF &nbsp; CHDOLLAR &nbsp; TUTORIAL======================================</span></span></strong></p>
+<p><strong><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12px">=================END &nbsp;OF &nbsp; CHDOLLAR &nbsp; TUTORIAL=======================</span></span></strong></p>
 
 </form>
 
