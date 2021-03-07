@@ -25,7 +25,7 @@
 <p><br />
 <span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12px">CHDollar Programming Language &nbsp;is a modern technology consists of JAVA OOPS, C# OOPS,&nbsp;<br />
 Behave like CDOLLAR OOPS, GDOLLAR OOPS,used in Remote &nbsp;WebApplication , and Advanced&nbsp;<br />
-OOPs. It  is invented  by  wilmix jemin .j  at   GDollar  Programming language <br />
+OOPs. It  is invented  by  wilmix jemin .j  at   GDollar  Programming language. <br />
 It &nbsp;is &nbsp;mainly &nbsp;used &nbsp;as a &nbsp; Remote Webappilication.<br />
 It is used in case of Billing,Forms ,normal &nbsp;remotewebapplication ,<br />
 &nbsp; CH$-GRAPHICS ,and complex problems.<br />
